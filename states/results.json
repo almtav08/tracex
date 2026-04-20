@@ -1,0 +1,12 @@
+{
+"rrf": {
+    "sasrec": {"mean_map": 0.18601587301587302, "mean_ndcg": 0.3329408065907789, "mean_hr": 1.0, "mean_mrr": 0.6328571428571428, "mean_coverage_ratio": 0.012466925561632536, "mean_backward_ratio": -0.0038745949671646907, "mean_repeat_ratio": 0.00013275521227961638, "mean_progress_ratio": -0.006723491880808183, "mean_frac_allowed_edges": -0.006590736668528556, "mean_novelty": 0.1128476697871528},
+    "caser": {"mean_map": 0.17042857142857143, "mean_ndcg": 0.3214456300043076, "mean_hr": 1.0, "mean_mrr": 0.6577777777777778, "mean_coverage_ratio": 0.012456194372228818, "mean_backward_ratio": -0.003940235393605378, "mean_repeat_ratio": 9.111892888944476e-05, "mean_progress_ratio": -0.006760797186129807, "mean_frac_allowed_edges": -0.006669678257240351, "mean_novelty": 0.10116432070846568},
+    "grurec": {"mean_map": 0.1863174603174603, "mean_ndcg": 0.3423949098294222, "mean_hr": 1.0, "mean_mrr": 0.7867460317460317, "mean_coverage_ratio": 0.012505569063920034, "mean_backward_ratio": -0.00396997394157119, "mean_repeat_ratio": 7.302336830264256e-05, "mean_progress_ratio": -0.006745661123813992, "mean_frac_allowed_edges": -0.0066726377555113405, "mean_novelty": 0.10129587104149966}
+},
+"cf": {
+    "caser": {"mean_map": 0.1754669312169312, "mean_ndcg": 0.33761507981230643, "mean_hr": 1.0, "mean_mrr": 0.7055555555555555, "mean_coverage_ratio": 0.01765873015873016, "mean_backward_ratio": -0.004553119562975671, "mean_repeat_ratio": 6.104875662149854e-05, "mean_progress_ratio": -0.00748458975351223, "mean_frac_allowed_edges": -0.007423540996890718, "mean_novelty": 0.000449523299104683},
+    "grurec": {"mean_map": 0.1728941798941799, "mean_ndcg": 0.32176507122710396, "mean_hr": 0.9333333333333333, "mean_mrr": 0.65, "mean_coverage_ratio": 0.01765873015873016, "mean_backward_ratio": -0.004657318669680015, "mean_repeat_ratio": -8.130168900282591e-06, "mean_progress_ratio": -0.00758845165709648, "mean_frac_allowed_edges": -0.007596581825996758, "mean_novelty": 0.004188085647969471},
+    "sasrec": {"mean_map": 0.16543121693121693, "mean_ndcg": 0.3144660187493416, "mean_hr": 0.9333333333333333, "mean_mrr": 0.665079365079365, "mean_coverage_ratio": 0.01765873015873016, "mean_backward_ratio": -0.004229028711158711, "mean_repeat_ratio": -1.996347940531768e-05, "mean_progress_ratio": -0.0069791182949891575, "mean_frac_allowed_edges": -0.006999081774394479, "mean_novelty": 0.03064049230387072}
+}
+}
